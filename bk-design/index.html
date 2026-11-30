@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="BK Design — Estudio de diseño digital. Identidad de marca, UI/UX y diseño web profesional."
+    />
+    <title>BK Design | Estudio de diseño digital</title>
+    <link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Syne:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="cursor" aria-hidden="true"></div>
+    <div class="cursor-dot" aria-hidden="true"></div>
+    <div class="page-loader" id="pageLoader">
+      <div class="loader-mark">BK</div>
+      <div class="loader-bar"><span></span></div>
+    </div>
+
+    <header class="header" id="header">
+      <a class="logo" href="#inicio" aria-label="BK Design — inicio">
+        <span class="logo-mark">BK</span>
+        <span class="logo-text">Design</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Principal">
+        <ul class="nav-list">
+          <li><a class="nav-link active" href="#inicio">Inicio</a></li>
+          <li><a class="nav-link" href="#nosotros">Nosotros</a></li>
+          <li><a class="nav-link" href="#servicios">Servicios</a></li>
+          <li><a class="nav-link" href="#proyectos">Proyectos</a></li>
+          <li><a class="nav-link" href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <a class="btn btn-sm header-cta" href="#contacto">Hablemos</a>
+
+      <button
+        class="nav-toggle"
+        id="navToggle"
+        type="button"
+        aria-label="Abrir menú"
+        aria-expanded="false"
+        aria-controls="nav"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero" id="inicio">
+        <div class="hero-bg" aria-hidden="true">
+          <div class="orb orb-1"></div>
+          <div class="orb orb-2"></div>
+          <div class="grid-lines"></div>
+        </div>
+
+        <div class="container hero-inner">
+          <p class="eyebrow reveal">Estudio creativo · 2026</p>
+          <h1 class="hero-title">
+            <span class="reveal">Diseñamos marcas</span>
+            <span class="reveal delay-1">que se sienten</span>
+            <span class="hero-accent reveal delay-2">intencionales.</span>
+          </h1>
+          <p class="hero-lead reveal delay-3">
+            BK Design crea identidades visuales, interfaces y sitios web con
+            precisión, contraste y movimiento. Azul, negro y un detalle que
+            nadie olvida.
+          </p>
+          <div class="hero-actions reveal delay-4">
+            <a class="btn btn-primary" href="#servicios">Ver servicios</a>
+            <a class="btn btn-ghost" href="#contacto">Solicitar propuesta</a>
+          </div>
+          <div class="hero-stats reveal delay-5">
+            <div>
+              <strong>48+</strong>
+              <span>proyectos</span>
+            </div>
+            <div>
+              <strong>12</strong>
+              <span>industrias</span>
+            </div>
+            <div>
+              <strong>100%</strong>
+              <span>a medida</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="about" id="nosotros">
+        <div class="container about-grid">
+          <div class="about-copy">
+            <p class="eyebrow">Nosotros</p>
+            <h2>Claridad visual. Ejecución impecable.</h2>
+            <p>
+              Somos un estudio de diseño enfocado en marcas que quieren verse
+              serias sin perder carácter. Combinamos sistemas tipográficos,
+              color y motion para que cada pieza —logo, web o producto—
+              comunique con autoridad.
+            </p>
+            <p>
+              Trabajamos con fundadores, equipos de producto y agencias que
+              necesitan un partner de diseño con criterio, no plantillas.
+            </p>
+            <ul class="about-list">
+              <li>Dirección de arte y naming visual</li>
+              <li>Sistemas de diseño y UI/UX</li>
+              <li>Sitios de alto impacto y performance</li>
+            </ul>
+          </div>
+          <div class="about-panel">
+            <div class="about-card">
+              <span class="about-card-label">Método</span>
+              <h3>Descubrir → Definir → Diseñar → Entregar</h3>
+              <p>
+                Un proceso corto, iterativo y documentado. Tú ves avances;
+                nosotros cuidamos el detalle.
+              </p>
+            </div>
+            <div class="about-float">
+              <span>BK</span>
+              <small>desde el primer pixel</small>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="services" id="servicios">
+        <div class="container">
+          <div class="section-head">
+            <p class="eyebrow">Servicios</p>
+            <h2>Lo que construimos contigo</h2>
+            <p class="section-lead">
+              Cuatro líneas de trabajo. Un mismo estándar: diseño que se ve
+              premium y funciona en el mundo real.
+            </p>
+          </div>
+
+          <div class="services-grid">
+            <article class="service-card">
+              <div class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" fill="none">
+                  <rect x="8" y="10" width="32" height="28" rx="4" stroke="currentColor" stroke-width="2" />
+                  <path d="M16 20h16M16 26h10" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                </svg>
+              </div>
+              <h3>Identidad de marca</h3>
+              <p>
+                Logo, paleta, tipografía y un sistema visual listo para crecer.
+                Tu marca deja de improvisar.
+              </p>
+              <span class="service-index">01</span>
+            </article>
+
+            <article class="service-card">
+              <div class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" fill="none">
+                  <rect x="7" y="12" width="34" height="24" rx="3" stroke="currentColor" stroke-width="2" />
+                  <circle cx="16" cy="24" r="3" stroke="currentColor" stroke-width="2" />
+                  <path d="M22 28l5-6 8 10H14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <h3>UI / UX</h3>
+              <p>
+                Flujos, wireframes y interfaces que se sienten naturales.
+                Menos fricción, más conversión.
+              </p>
+              <span class="service-index">02</span>
+            </article>
+
+            <article class="service-card">
+              <div class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" fill="none">
+                  <path d="M10 14h28v20H10z" stroke="currentColor" stroke-width="2" />
+                  <path d="M10 18h28M16 34v4M32 34v4M18 38h12" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                </svg>
+              </div>
+              <h3>Diseño web</h3>
+              <p>
+                Landing pages y sitios corporativos con HTML, CSS y JavaScript:
+                rápidos, responsivos y con carácter.
+              </p>
+              <span class="service-index">03</span>
+            </article>
+
+            <article class="service-card">
+              <div class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" fill="none">
+                  <path d="M24 8l4.5 9.2L38 19l-7 6.8 1.6 10.2L24 31.2 15.4 36 17 25.8 10 19l9.5-1.8L24 8z" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <h3>Dirección creativa</h3>
+              <p>
+                Campañas, presentaciones y motion. Un hilo visual coherente en
+                cada punto de contacto.
+              </p>
+              <span class="service-index">04</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="projects" id="proyectos">
+        <div class="container">
+          <div class="section-head">
+            <p class="eyebrow">Proyectos</p>
+            <h2>Selección reciente</h2>
+          </div>
+          <div class="projects-list">
+            <article class="project-row">
+              <span class="project-year">2026</span>
+              <div>
+                <h3>Northline Capital</h3>
+                <p>Rebrand + sitio institucional</p>
+              </div>
+              <span class="project-tag">Fintech</span>
+            </article>
+            <article class="project-row">
+              <span class="project-year">2025</span>
+              <div>
+                <h3>Aura Atelier</h3>
+                <p>Identidad y e-commerce visual</p>
+              </div>
+              <span class="project-tag">Moda</span>
+            </article>
+            <article class="project-row">
+              <span class="project-year">2025</span>
+              <div>
+                <h3>Pulse Labs</h3>
+                <p>UI de producto y design system</p>
+              </div>
+              <span class="project-tag">SaaS</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta-band">
+        <div class="container cta-band-inner">
+          <h2>¿Tu marca necesita un upgrade?</h2>
+          <a class="btn btn-primary" href="#contacto">Agendar una llamada</a>
+        </div>
+      </section>
+
+      <section class="contact" id="contacto">
+        <div class="container contact-grid">
+          <div class="contact-copy">
+            <p class="eyebrow">Contacto</p>
+            <h2>Cuéntanos qué estás construyendo</h2>
+            <p>
+              Respuesta en 24–48 horas. Cuéntanos el proyecto, el plazo y el
+              alcance. Si encaja, te enviamos una propuesta clara.
+            </p>
+            <ul class="contact-meta">
+              <li>
+                <span>Email</span>
+                <a href="mailto:hola@bkdesign.com">hola@bkdesign.com</a>
+              </li>
+              <li>
+                <span>Estudio</span>
+                <span>Remoto · LATAM / EU</span>
+              </li>
+            </ul>
+          </div>
+
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="field">
+              <label for="name">Nombre</label>
+              <input id="name" name="name" type="text" autocomplete="name" required />
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" autocomplete="email" required />
+            </div>
+            <div class="field">
+              <label for="service">Servicio</label>
+              <select id="service" name="service" required>
+                <option value="">Selecciona una opción</option>
+                <option value="identidad">Identidad de marca</option>
+                <option value="uiux">UI / UX</option>
+                <option value="web">Diseño web</option>
+                <option value="creativa">Dirección creativa</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="message">Mensaje</label>
+              <textarea id="message" name="message" rows="5" required></textarea>
+            </div>
+            <button class="btn btn-primary btn-full" type="submit">
+              Enviar mensaje
+            </button>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <a class="logo" href="#inicio">
+          <span class="logo-mark">BK</span>
+          <span class="logo-text">Design</span>
+        </a>
+        <p>© <span id="year"></span> BK Design. Todos los derechos reservados.</p>
+        <a class="to-top" href="#inicio">Volver arriba</a>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
